@@ -1,0 +1,25 @@
+/* 공통사항 */
+/* 모든여백 제거 */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* li장식제거 */
+li{
+    list-style: none;
+}
+/* a 밑줄제거, 글자색 상속 */
+a{
+    text-decoration: none;
+    color: inherit;
+}
+/* img 위아래정렬, 최대너비 */
+img{
+    max-width: 100%;
+    vertical-align: middle;
+}
+/* 기울기 */
+address, em, i{
+    font-style: normal;
+}
