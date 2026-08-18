@@ -1,0 +1,164 @@
+body {
+    font-family: "Pretendary", sans-serif;
+}
+
+.main_project {
+    background: url(./byheyday_img/project/main/Project-main.png);
+    max-width: 1920px;
+    height: 960px;
+    margin: 0 auto;
+}
+
+.main_project_inner {
+    display: flex;
+    position: relative;
+    max-width: 100%;
+    height: 960px;
+    margin: 0 auto;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.project-left {
+    margin: 475px 0 180px 350px;
+}
+
+.title-box .section-title {
+    font-size: 84px;
+    font-weight: 600;
+    line-height: 100px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+
+.title-box .sub-title {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 29px;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.title-box .btn {
+    display: block;
+    width: 295px;
+    height: 52px;
+    text-align: center;
+    line-height: 52px;
+    background-color: #fff;
+    color: #000;
+    border-radius: 10px;
+}
+.title-box .btn-black{
+    display: block;
+    width: 190px;
+    height: 52px;
+    background-color: #000;
+    color: #fff;
+}
+.project-right {
+    position: absolute;
+    left: 50%;
+    top: 90px;
+    width: 592px;
+    height: 741px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.project-right>* {
+    /* position: relative; */
+
+}
+
+.project-right .project-tab-menu {
+    display: flex;
+    gap: 34px;
+    margin-top: 24px;
+    font-size: 24px;
+    font-weight: 500;
+    color: #A3A1A1;
+}
+
+.project-right .project-tab-menu .active {
+    color: #fff;
+    font-weight: 600;
+}
+
+.project-right .project-tab-menu>li {
+    padding: 16px 0;
+}
+
+.project-type-list .text-box {
+    text-align: right;
+    padding: 10px 16px 0 0;
+    color: #fff;
+    font-weight: 300;
+    line-height: 19px;
+}
+
+.project-right .tab-circle {
+    display: flex;
+    gap: 12px;
+}
+
+.project-right .tab-circle span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #4D4D4D;
+}
+
+.project-right .tab-circle .active {
+    background-color: #D5D5D5;
+}
+
+/* .project-right .project-type-list>div{
+    display: none;
+}
+.project-right .project-type-list>.active{
+    display: block;
+} */
+.project-type-office,
+.project-type-stay,
+.project-type-fb {
+    display: none;
+}
+/* lounge */
+.lounge_project{
+}
+.lounge-left .section-title{
+    color: #000;
+}
+.lounge-left .sub-title{
+    color:#4E4E4E
+}
+.lounge_project_inner{
+    height: 960px;
+    display: flex;
+    gap: 86px;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding-top: 190px;
+    background-color: #F6FEFD;
+}
+.lounge-left{
+    margin-left: 7.3%;
+}
+.lounge-right{
+
+}
+.lounge-right .lounge-list{
+    display: flex;
+    gap: 1.25em;
+    /* overflow: hidden; */
+}
+.lounge-right .lounge-list>li{
+    flex:0 0 calc((100% - 10px) / 4);
+    
+}
