@@ -38,7 +38,7 @@ body {
     margin-bottom: 30px;
 }
 
-.title-box .btn {
+.btn {
     display: block;
     width: 295px;
     height: 52px;
@@ -48,13 +48,15 @@ body {
     color: #000;
     border-radius: 10px;
 }
-.title-box .btn-black{
+
+.btn-black {
     display: block;
     width: 190px;
     height: 52px;
     background-color: #000;
     color: #fff;
 }
+
 .project-right {
     position: absolute;
     left: 50%;
@@ -129,36 +131,146 @@ body {
 .project-type-fb {
     display: none;
 }
+
 /* lounge */
-.lounge_project{
-}
-.lounge-left .section-title{
+.lounge_project {}
+
+.lounge-left .section-title {
     color: #000;
 }
-.lounge-left .sub-title{
-    color:#4E4E4E
+
+.lounge-left .sub-title {
+    color: #4E4E4E
 }
-.lounge_project_inner{
-    height: 960px;
+
+.lounge_project_inner {
+    /* height: 960px; */
     display: flex;
     gap: 86px;
     max-width: 1920px;
     margin: 0 auto;
-    padding-top: 190px;
-    background-color: #F6FEFD;
+    padding: 190px 0 230px;
+    background-color: #EFF2F6;
 }
-.lounge-left{
+
+.lounge-left {
     margin-left: 7.3%;
 }
-.lounge-right{
 
-}
-.lounge-right .lounge-list{
+.lounge-right {}
+
+.lounge-right .lounge-list {
     display: flex;
     gap: 1.25em;
     /* overflow: hidden; */
 }
-.lounge-right .lounge-list>li{
-    flex:0 0 calc((100% - 10px) / 4);
-    
+
+.lounge-right .lounge-list>li {
+    flex: 0 0 calc((100% - 10px) / 4);
+
+}
+
+/* work office */
+.work-space-wrap>.inner {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 200px 0 230px;
+    background-color: #505050;
+}
+
+.work-space-wrap .bg-btn {
+    position: relative;
+    /* background-color: pink; */
+    width: 100%;
+    height: 60px;
+}
+
+.work-space-wrap .btn {
+    margin-bottom: 26px;
+    position: absolute;
+    right: 35%;
+
+}
+
+.work-space-list>li .text-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    color: #fff;
+    padding: 50px 80px;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.work-space-list>.swiper-slide-active .text-box {
+    opacity: 1;
+}
+
+/* .work-space-list .text-box>h3{
+    font-size: 2.5em;
+} */
+
+/* progress */
+.progress .inner {
+    max-width: 1640px;
+    margin: 0 auto;
+}
+
+.progress .section-title {
+    padding: 76px 0 1em;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.progress .detail {
+    margin-bottom: 3em;
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+.progress-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.progress-list>li {
+    /* width: 100%; */
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid #ccc;
+}
+
+.progress-list:last-child {
+    border-right: none;
+}
+.progress-set{
+    padding: 1em 0;
+}
+.progress-set p{
+    font-size: 1.25em;
+    font-weight: 500;
+}
+.progress-set .step{
+    margin: 0.6em 0;
+}
+.progress-set img {
+    width: 40px;
+}
+
+.progress-end {
+    margin-top: 4.75em;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2em;
+}
+
+.progress-end .sub-title{
+    font-size: 1.5em;
 }
