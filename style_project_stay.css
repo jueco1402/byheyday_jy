@@ -1,12 +1,4 @@
-/* 리셋 및 기본 설정 */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+.stay-wrap {
   background-color: #ebf1f6; /* 배경 연푸른색 */
   display: flex;
   justify-content: center;
