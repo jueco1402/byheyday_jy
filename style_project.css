@@ -121,11 +121,17 @@ body {
 .project-right .project-type-list>.active{
     display: block;
 } */
-.project-type-office,
+.project-type-list>div.active{
+    display: block;
+}
+.project-type-list>div{
+    display: none;
+}
+/* .project-type-office,
 .project-type-stay,
 .project-type-fb {
     display: none;
-}
+} */
 
 /* lounge */
 .lounge_project {
